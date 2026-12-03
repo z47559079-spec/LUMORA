@@ -796,3 +796,167 @@ img {
     animation-duration: .01ms !important;
   }
 }
+
+/* =================================
+   LUMORA - PREMIUM VISUAL UPGRADE
+================================= */
+
+/* BACKGROUND */
+body {
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(116, 48, 220, 0.22), transparent 38%),
+        radial-gradient(ellipse at 85% 35%, rgba(0, 145, 255, 0.17), transparent 38%),
+        radial-gradient(ellipse at 50% 90%, rgba(170, 45, 255, 0.13), transparent 42%),
+        linear-gradient(135deg, #05050c, #0c0920 48%, #050914) !important;
+    background-attachment: fixed !important;
+    color: #ffffff;
+}
+
+/* ALL HEADINGS */
+h1, h2, h3, h4 {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.7px;
+}
+
+/* GENERAL TEXT */
+p, a, span, button, label {
+    font-weight: 600;
+}
+
+/* HERO TITLE */
+.hero h1 {
+    font-size: clamp(45px, 5.5vw, 75px);
+    font-weight: 900 !important;
+    text-shadow: 0 0 28px rgba(155, 92, 255, .18);
+}
+
+.gradient-text {
+    background: linear-gradient(
+        90deg,
+        #c18aff,
+        #6cbdff,
+        #e0a3ff
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent !important;
+    font-weight: 900 !important;
+}
+
+/* PARAGRAPHS */
+.hero-description,
+.section-heading p,
+.technology-content > p,
+.about-section p {
+    color: #d5d0e8 !important;
+    font-weight: 500;
+    line-height: 2.2;
+}
+
+/* HEADER */
+.header {
+    border-bottom: 1px solid rgba(174, 119, 255, .22);
+}
+
+.navigation a {
+    color: #e2ddf2;
+    font-weight: 700;
+}
+
+.navigation a:hover {
+    color: #b98aff;
+    text-shadow: 0 0 15px #9b5cff;
+}
+
+/* CATEGORY CARDS */
+.category-card {
+    background: linear-gradient(
+        145deg,
+        rgba(104, 55, 180, .17),
+        rgba(15, 20, 45, .72)
+    );
+    border: 1px solid rgba(166, 115, 255, .22);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .18);
+}
+
+.category-card:hover {
+    box-shadow: 0 12px 40px rgba(133, 75, 255, .2);
+}
+
+/* PRODUCT CARDS */
+.product-card {
+    background: linear-gradient(
+        145deg,
+        rgba(32, 24, 57, .96),
+        rgba(9, 14, 32, .98)
+    );
+    border: 1px solid rgba(153, 104, 255, .28);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .25);
+}
+
+.product-info h3 {
+    color: #ffffff !important;
+    font-size: 19px;
+    font-weight: 800 !important;
+}
+
+.product-description {
+    color: #c6c0db !important;
+    font-weight: 500;
+}
+
+.product-price {
+    color: #c69aff !important;
+    font-weight: 800;
+}
+
+/* TECHNOLOGY SECTION */
+.technology-content h2,
+.about-section h2 {
+    font-weight: 900 !important;
+    text-shadow: 0 0 25px rgba(150, 90, 255, .2);
+}
+
+/* BUTTONS */
+.primary-button,
+.add-button,
+.cart-button {
+    font-weight: 800 !important;
+    box-shadow: 0 0 22px rgba(135, 75, 255, .22);
+}
+
+.primary-button:hover,
+.add-button:hover {
+    box-shadow: 0 0 30px rgba(65, 160, 255, .4);
+}
+
+/* ABOUT */
+.about-section {
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(115, 57, 205, .22),
+            rgba(10, 10, 25, .8) 70%
+        );
+    border-color: rgba(160, 110, 255, .28);
+}
+
+/* FOOTER */
+.footer {
+    background: rgba(10, 10, 25, .65);
+    border-top: 1px solid rgba(150, 100, 255, .25);
+}
+
+.footer p,
+.footer > span {
+    color: #d0c8e4;
+}
+
+/* SMOOTH APPEARANCE */
+.product-card,
+.category-card,
+.hero-image-frame,
+.technology-visual {
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .25);
+}
