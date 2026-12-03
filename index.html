@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080812">
+  <meta name="description" content="LUMORA - Smart Home, Smart Living">
+  <title>LUMORA | Smart Living</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="header">
+    <a href="#home" class="logo">LUM<span>O</span>RA<span class="logo-dot">.</span></a>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+      <a href="#products" data-fa="محصولات" data-en="Products">محصولات</a>
+      <a href="#technology" data-fa="تکنولوژی" data-en="Technology">تکنولوژی</a>
+      <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
+      <a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-button" id="languageButton">EN</button>
+      <button class="cart-button" id="cartButton">
+        <span data-fa="سبد خرید" data-en="Cart">سبد خرید</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          <span class="status-dot"></span>
+          <span data-fa="نسل جدید زندگی هوشمند" data-en="THE NEXT GENERATION OF SMART LIVING">
+            نسل جدید زندگی هوشمند
+          </span>
+        </span>
+
+        <h1>
+          <span data-fa="خانه‌ای فراتر از" data-en="A HOME BEYOND">خانه‌ای فراتر از</span>
+          <span class="gradient-text" data-fa="تصور شما" data-en="IMAGINATION">تصور شما</span>
+        </h1>
+
+        <p class="hero-description"
+           data-fa="با تکنولوژی‌های هوشمند، خانه‌ات را به فضایی مدرن، راحت و متفاوت تبدیل کن. آینده از همین‌جا شروع می‌شود."
+           data-en="Transform your home into a modern, comfortable and extraordinary space with smart technology. The future starts here.">
+          با تکنولوژی‌های هوشمند، خانه‌ات را به فضایی مدرن، راحت و متفاوت تبدیل کن. آینده از همین‌جا شروع می‌شود.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="primary-button">
+            <span data-fa="مشاهده محصولات" data-en="Explore Products">مشاهده محصولات</span>
+            <span>↗</span>
+          </a>
+          <a href="#technology" class="secondary-button"
+             data-fa="کشف تکنولوژی" data-en="Discover Technology">
+            کشف تکنولوژی
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>24/7</strong>
+            <span data-fa="کنترل هوشمند" data-en="Smart Control">کنترل هوشمند</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span data-fa="تجربه مدرن" data-en="Modern Experience">تجربه مدرن</span>
+          </div>
+          <div>
+            <strong>∞</strong>
+            <span data-fa="امکانات جدید" data-en="New Possibilities">امکانات جدید</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
+            alt="Modern luxury smart home interior"
+            class="hero-image"
+          >
+          <div class="image-overlay"></div>
+
+          <div class="floating-card top-card">
+            <span class="floating-icon">✦</span>
+            <div>
+              <strong data-fa="خانه هوشمند" data-en="Smart Home">خانه هوشمند</strong>
+              <small data-fa="همیشه متصل" data-en="Always Connected">همیشه متصل</small>
+            </div>
+          </div>
+
+          <div class="floating-card bottom-card">
+            <span class="connection-icon"></span>
+            <div>
+              <strong data-fa="سیستم فعال است" data-en="System Active">سیستم فعال است</strong>
+              <small data-fa="همه چیز تحت کنترل شماست" data-en="Everything is under control">همه چیز تحت کنترل شماست</small>
+            </div>
+          </div>
+        </div>
+        <div class="hero-orbit"></div>
+      </div>
+
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories section-container">
+      <div class="section-heading">
+        <span class="eyebrow" data-fa="دنیای LUMORA" data-en="THE WORLD OF LUMORA">دنیای LUMORA</span>
+        <h2 data-fa="خانه‌ات را هوشمندتر کن" data-en="Make Your Home Smarter">
+          خانه‌ات را هوشمندتر کن
+        </h2>
+      </div>
+
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <span>◉</span>
+          <h3 data-fa="نورپردازی هوشمند" data-en="Smart Lighting">نورپردازی هوشمند</h3>
+          <p data-fa="نور را مطابق حال و هوایت تنظیم کن" data-en="Set the light to match your mood">نور را مطابق حال و هوایت تنظیم کن</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <span>⌂</span>
+          <h3 data-fa="امنیت خانه" data-en="Home Security">امنیت خانه</h3>
+          <p data-fa="آرامش با کنترل هوشمند" data-en="Peace of mind with smart control">آرامش با کنترل هوشمند</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <span>◈</span>
+          <h3 data-fa="کنترل هوشمند" data-en="Smart Control">کنترل هوشمند</h3>
+          <p data-fa="مدیریت خانه با یک لمس" data-en="Manage your home with one touch">مدیریت خانه با یک لمس</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <span>♫</span>
+          <h3 data-fa="صوتی هوشمند" data-en="Smart Audio">صوتی هوشمند</h3>
+          <p data-fa="صدایی متفاوت در خانه" data-en="A different sound experience">صدایی متفاوت در خانه</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products-section section-container" id="products">
+      <div class="section-heading product-heading">
+        <div>
+          <span class="eyebrow" data-fa="انتخاب ویژه" data-en="CURATED COLLECTION">انتخاب ویژه</span>
+          <h2 data-fa="محصولات هوشمند" data-en="Smart Products">محصولات هوشمند</h2>
+          <p data-fa="تکنولوژی‌هایی که زندگی روزمره را متحول می‌کنند."
+             data-en="Technology that transforms everyday living.">
+            تکنولوژی‌هایی که زندگی روزمره را متحول می‌کنند.
+          </p>
+        </div>
+        <span class="collection-label">LUMORA / 2026</span>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="technology-section section-container" id="technology">
+      <div class="technology-visual">
+        <img
+          src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1000&q=85"
+          alt="Smart home technology"
+          loading="lazy"
+        >
+        <div class="technology-badge">SMART<br>FUTURE</div>
+      </div>
+
+      <div class="technology-content">
+        <span class="eyebrow" data-fa="تجربه‌ای متفاوت" data-en="A DIFFERENT EXPERIENCE">تجربه‌ای متفاوت</span>
+        <h2 data-fa="همه چیز، فقط با یک لمس" data-en="Everything, Just One Touch">
+          همه چیز، فقط با یک لمس
+        </h2>
+        <p data-fa="از نور و دما تا امنیت و سرگرمی؛ تکنولوژی خانه هوشمند به شما کمک می‌کند کنترل بیشتری بر محیط زندگی خود داشته باشید."
+           data-en="From lighting and temperature to security and entertainment, smart home technology gives you more control over your living space.">
+          از نور و دما تا امنیت و سرگرمی؛ تکنولوژی خانه هوشمند به شما کمک می‌کند کنترل بیشتری بر محیط زندگی خود داشته باشید.
+        </p>
+
+        <div class="feature-list">
+          <div><span>✓</span><span data-fa="کنترل آسان و سریع" data-en="Easy and fast control">کنترل آسان و سریع</span></div>
+          <div><span>✓</span><span data-fa="طراحی مدرن و زیبا" data-en="Modern and elegant design">طراحی مدرن و زیبا</span></div>
+          <div><span>✓</span><span data-fa="تجربه زندگی راحت‌تر" data-en="A more comfortable lifestyle">تجربه زندگی راحت‌تر</span></div>
+        </div>
+
+        <a href="#products" class="primary-button">
+          <span data-fa="شروع تجربه هوشمند" data-en="Start Smart Living">شروع تجربه هوشمند</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section-container" id="about">
+      <span class="eyebrow">ABOUT LUMORA</span>
+      <h2 data-fa="آینده، همین امروز شروع می‌شود."
+          data-en="The Future Starts Today.">
+        آینده، همین امروز شروع می‌شود.
+      </h2>
+      <p data-fa="LUMORA با هدف نزدیک‌تر کردن تکنولوژی به زندگی روزمره شکل گرفته است. ما دنیایی را تصور می‌کنیم که در آن خانه فقط یک مکان نیست؛ تجربه‌ای هوشمند و شخصی است."
+         data-en="LUMORA brings technology closer to everyday life. We imagine a world where home is more than a place — it is a smart and personal experience.">
+        LUMORA با هدف نزدیک‌تر کردن تکنولوژی به زندگی روزمره شکل گرفته است. ما دنیایی را تصور می‌کنیم که در آن خانه فقط یک مکان نیست؛ تجربه‌ای هوشمند و شخصی است.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <a href="#home" class="logo">LUM<span>O</span>RA<span class="logo-dot">.</span></a>
+    <p data-fa="زندگی هوشمند از اینجا آغاز می‌شود." data-en="Smart living starts here.">
+      زندگی هوشمند از اینجا آغاز می‌شود.
+    </p>
+    <span>© 2026 LUMORA. All rights reserved.</span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+</body>
+</html>
