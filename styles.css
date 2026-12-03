@@ -195,7 +195,7 @@ img {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(7,7,7,.94) 0%, rgba(7,7,7,.74) 43%, rgba(7,7,7,.15) 100%),
-    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat;
+    url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat;
   transform: scale(1.025);
   animation: heroZoom 18s ease-in-out infinite alternate;
 }
